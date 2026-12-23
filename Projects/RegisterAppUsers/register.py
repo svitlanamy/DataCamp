@@ -2,7 +2,7 @@ import traceback
 from python_functions import validate_name, validate_email, validate_password
 
 def validate_user(name, email, password):
-    print("validate_user"+ ": "+ name + ": "+  email+ ": "+   password)    
+    print("validate_user"+ ": "+ name + ": "+  email+ ": ")    
 
     if validate_name(name) == False:
         raise ValueError("Checks that the name is greater than two characters and is a string data type")
@@ -13,7 +13,7 @@ def validate_user(name, email, password):
     return True
 
 def register_user(name, email, password):
-    print("register_user:"+ ": "+ name + ": "+  email+ ": "+   password)  
+    print("register_user:"+ ": "+ name + ": "+  email+ ": ")  
     try:
         validate_user(name, email, password)
     except:
