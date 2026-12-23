@@ -8,7 +8,7 @@ Python notebooks and small projects from my DataCamp Data Engineer track. I am a
 ## Projects
 
 ### Cleaning Bank Marketing Campaign Data
-`Projects/Cleaning Bank Marketing Compaign Data/`
+`Projects/Cleaning Bank Marketing Campaign Data/`
 
 Cleaned and restructured a bank's marketing campaign dataset with pandas, so it could be loaded into a PostgreSQL database and reused for future campaigns.
 
